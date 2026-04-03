@@ -1,0 +1,9 @@
+flask
+numpy
+scikit-learn
+tensorflow
+jsonschema
+pandas
+keras-cv
+keras-hub
+keras
